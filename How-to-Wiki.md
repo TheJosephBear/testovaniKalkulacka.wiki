@@ -1,7 +1,7 @@
 # Jak na Wiki
 Krok první
-spooky scary kostlivec* 
-a nový svět*
+* spooky scary kostlivec
+* a nový svět
 ## Proč a jak na wiki
 nevím*
 třeba*
